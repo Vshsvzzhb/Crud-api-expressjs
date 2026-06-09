@@ -1,0 +1,16 @@
+{
+  "name": "api-siswa-node",
+  "version": "1.0.0",
+  "description": "API CRUD Siswa",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0"
+  }
+}
